@@ -43,8 +43,8 @@ console.log("Average :", average);//o/p:Average:87
 
 //Task 5: Age Checker
 
-let age = 20;
-if (age >= 18) {
+let age1 = 20;
+if (age1 >= 18) {
     console.log("Eligible to Vote");
 } else {
     console.log("Not Eligible");
@@ -152,11 +152,11 @@ console.log("Recharge Amount :", rechargeAmount);//o/p:399
 
 let foodName = "Biryani";
 let quantity = 2;
-let price = 250;
+let price1 = 250;
 let totalBill = quantity * price;
 console.log("Food Name :", foodName);//o/p:Biryani
 console.log("Quantity :", quantity);//o/p:2
-console.log("Price :", price);//o/p:205
+console.log("Price :", price1);//o/p:205
 console.log("Total Bill :", totalBill);//o/p:500
 
 //Mini Project
@@ -165,13 +165,13 @@ console.log("Total Bill :", totalBill);//o/p:500
 
 // Employee Management System
 
-let employee = {
-    empId: "EMP101",
-    name: "Rahul",
-    department: "Frontend",
-    salary: 30000,
-    experience: 3,
-    skills: ["HTML", "CSS", "JavaScript"]
+let employe = {
+    empId1: "EMP101",
+    name1: "Rahul",
+    department1: "Frontend",
+    salary1: 30000,
+    experience1: 3,
+    skills1: ["HTML", "CSS", "JavaScript"]
 };
 let choice = Number(prompt(`
 1. Add Employee Details
@@ -184,29 +184,29 @@ Enter Your Choice:
 `));
 switch (choice) {
     case 1:
-        employee.empId = prompt("Enter Employee ID");
-        employee.name = prompt("Enter Employee Name");
-        employee.department = prompt("Enter Department");
-        employee.salary = Number(prompt("Enter Salary"));
-        employee.experience = Number(prompt("Enter Experience"));
+        employee.empId1 = prompt("Enter Employee ID");
+        employee.name1 = prompt("Enter Employee Name");
+        employee.department1 = prompt("Enter Department");
+        employee.salary1 = Number(prompt("Enter Salary"));
+        employee.experience1 = Number(prompt("Enter Experience"));
         console.log("Employee Added Successfully");
         break;
     case 2:
-        for (let key in employee) {
+        for (let key in employe) {
             if (key != "skills") {
-                console.log(`${key} : ${employee[key]}`);
+                console.log(`${key} : ${employe[key]}`);
             }
         }
         break;
     case 3:
-        let bonus = employee.salary * 10 / 100;
-        let totalSalary = employee.salary + bonus;
-        console.log("Basic Salary :", employee.salary);
+        let bonus = employe.salary1 * 10 / 100;
+        let totalSalary = employe.salary1 + bonus;
+        console.log("Basic Salary :", employe.salary1);
         console.log("Bonus :", bonus);
         console.log("Total Salary :", totalSalary);
         break;
     case 4:
-        if (employee.experience >= 2) {
+        if (employe.experience1 >= 2) {
             console.log("Experienced Employee");
         } else {
             console.log("Fresher Employee");
@@ -214,7 +214,7 @@ switch (choice) {
         break;
     case 5:
         console.log("Employee Skills");
-        for (let skill of employee.skills) {
+        for (let skill of employe.skills1) {
             console.log(skill);
         }
         break;
